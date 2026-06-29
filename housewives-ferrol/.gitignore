@@ -1,0 +1,18 @@
+# Rendered / generated media — keep source-of-truth in git, not heavy binaries.
+# (Generated video/audio lives at signed URLs from the pipeline; download locally
+#  for review but don't commit them.)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# ...except small committed reference frames used to lock character identity:
+!episodes/_assets/refs/*.png
+
+# Scratch / local
+*.tmp
+.DS_Store
