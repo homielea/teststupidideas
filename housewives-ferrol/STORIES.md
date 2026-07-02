@@ -46,7 +46,18 @@ For each raw story, the agent fills this out before scripting:
   *pulpo* was "real" *pulpo* or "frozen, you can tell."
 
 <!-- YOUR STORIES BELOW -->
--
+- ⭐ **Pulpos from the sky** *(draft — confirming details)*: On the night of San
+  Xoán, at a packed beach *chiringuito*, everyone dancing under a sky full of
+  stars — octopuses start falling out of the sky and landing on the sand. Nobody
+  knows where they're coming from. Instead of panic, the crowd's instinct is pure
+  Galego: *free pulpo*. People start collecting them; the mystery is never really
+  solved; and the storyteller ends up with their own octopus about a week later,
+  having spent days telling everyone about the great octopus rain.
+  - *Universal hook:* the surreal treated as completely normal + the primal joy
+    of unexpected free food.
+  - *Comic escalation:* rival neighbors racing to grab the most pulpos; someone
+    declaring it an omen; a barrio-wide investigation into "who is raining
+    octopus"; the WhatsApp group split over whether it's a miracle or a menace.
 -
 -
 
