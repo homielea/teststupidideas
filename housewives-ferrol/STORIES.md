@@ -58,6 +58,50 @@ For each raw story, the agent fills this out before scripting:
   - *Comic escalation:* rival neighbors racing to grab the most pulpos; someone
     declaring it an omen; a barrio-wide investigation into "who is raining
     octopus"; the WhatsApp group split over whether it's a miracle or a menace.
+- ⭐ **The tanatorio triangle** *(raw)*: At a 24-hour *tanatorio* wake, the
+  *barrio* hairdresser (*peluquera*) runs into her **ex-boyfriend** — already
+  excruciating, and made worse because a mutual friend is the one who brought
+  them all there together. The twist that turns it from awkward to operatic: the
+  ex is now back with a woman who works as the ***tanatopractora / tanatoestética***
+  — she does the cosmetic makeup on the deceased. And the *peluquera* herself
+  once dreamed of doing exactly that job. So at this wake she watches, in one
+  room, the woman who "replaced" her doing her own hands' work on a dead face —
+  living the career she almost had *and* holding the man she used to. Everyone in
+  the room can feel the temperature.
+  - *Cultural texture (keep):* Spanish *tanatorios* run ~24h+ with the open
+    casket and cosmetic restoration of the body — the setting is intimate,
+    crowded, and weirdly social. Gossip and grief share the same room.
+  - *Universal hook:* running into your ex at the worst possible place — and
+    discovering the person who replaced you *also* took the future you imagined
+    for yourself.
+  - *Comic escalation (ideas):* the mutual friend obliviously trying to make
+    everyone "catch up"; the *peluquera* professionally critiquing the corpse's
+    contour in her head; a whispered war over whose foundation shade the deceased
+    would've wanted; the whole wake quietly choosing sides while pretending to
+    mourn.
+- ⭐ **The concrete monstrosity** *(raw)*: A brutally modern concrete building
+  goes up in a traditional *barrio* where it fits *nothing* around it. The
+  neighborhood's self-appointed inspector — "the strict German everyone loves,"
+  who personally checks whether the builders got the measurements right — leads
+  the vigilance. Directly across from the site lives the **Rasta** neighbor who
+  grows a *lot* of weed; the whole lane smells of it as you pass. And the comic
+  engine that never stops: the inspector's **animals keep escaping** — the dog,
+  a goat, a sheep — straight onto the construction site, so the builders are
+  forever **shouting over the fence** about the livestock in their cement.
+  - *Real-life seed (private):* this is **me** — the affectionate-strict
+    foreigner who watches the site like a hawk. Fictionalize the "German" into a
+    composite so it isn't 1:1 me (see note below).
+  - *Universal hook:* the one neighbor who appoints themselves guardian of How
+    Things Should Be Done — and the neighborhood that half-resents, half-relies
+    on them.
+  - *Comic escalation:* the concrete "cube" as a slow-motion villain; the
+    inspector's clipboard vs. the builders' patience; the Rasta neighbor
+    serenely uninvolved in a cloud of smoke while a goat eats the site plans;
+    the animals as recurring saboteurs; the barrio secretly betting on whether
+    the building passes inspection.
+  - *Fictionalization flag:* map the "strict German" onto **Carme** (she already
+    IS this energy — the clipboard she has no authority to carry) or a new
+    composite expat, so it reads "that's so us," never "that's literally you."
 -
 -
 
