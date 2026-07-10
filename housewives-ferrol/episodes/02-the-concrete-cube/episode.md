@@ -18,7 +18,7 @@
 
 | Field | Real (private) | Fictionalized (shippable) |
 |---|---|---|
-| Who | **me** — the affectionate-strict foreigner who watches the site | **Ingrid**: tall, close-cropped steel-grey hair, round wire glasses, olive waxed jacket. New name + new look — deliberately NOT my appearance |
+| Who | **me** — the affectionate-strict foreigner who watches the site | **Ingrid**: late-30s, long blonde hair, bright blue eyes, olive waxed jacket (the youngest and most exacting one on the block). A flattering self-fictionalization — name, backstory & specifics changed so she's a character, not my ID photo |
 | The garden neighbor | a real neighbor who grows weed | **Lito**: wiry older man, long grey beard, wool beanie. New name + new look. Weed kept (your gate call) but played as warm, winking barrio texture — never explicit, never "who he really is" |
 | Where | next to my real house | a construction lot in Barrio das Brétemas |
 | Core absurd moment (keep) | self-appointed inspector + livestock invading the site + builders shouting over the fence | **kept — this is the gold** |
@@ -63,7 +63,7 @@
        But somebody — thank God — was watching it.
 [0:13] (INGRID at the fence: measuring tape, clipboard, hi-vis over an olive jacket)
 [0:15] INGRID (crisp, warm accent):
-       Forty years I live here. This wall — is two centimeters not straight.
+       Eighteen years I live here. This wall — is two centimeters not straight.
        I have written it down.
 [0:20] CARME (loyal deputy, own clipboard):
        Write it twice, Ingrid.
@@ -110,7 +110,7 @@
 | Shot | Dur | Prompt | Model | Notes |
 |---|---|---|---|---|
 | 1 | 5s | Wide establishing, wet granite-and-moss old Galician *barrio* in grey *orballo*, a raw modern concrete cube half-built among stone houses, jarring, telenovela push-in | sora-2 | HOOK — the wrongness |
-| 2 | 4s | `Ingrid — tall Northern-European expat woman, close-cropped steel-grey hair, round wire-rim glasses, olive waxed rain jacket over hi-vis vest, measuring tape + clipboard, precise upright posture` at a construction fence, measuring a wall | seedance-2 | spark |
+| 2 | 4s | `Ingrid — Northern-European expat woman, late 30s, long blonde hair in a practical ponytail, bright blue eyes, olive waxed rain jacket over hi-vis vest, measuring tape + clipboard, precise upright posture` at a construction fence, measuring a wall | seedance-2 | spark |
 | 3 | 3s | `Carme — stout older Galician woman, tight grey bun, burgundy buttoned cardigan, clipboard, imperious posture` nodding gravely beside her | seedance-2 | deputy |
 | 4 | 4s | Over-the-fence POV: a builder in a hard hat bellowing, exasperated, gesturing at the ground | seedance-2 | the shout |
 | 5 | 4s | A goat standing calmly in wet grey concrete on a construction site, rain, absurd dignity | seedance-2 | rule of three |

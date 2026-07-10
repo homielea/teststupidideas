@@ -55,6 +55,35 @@ Chaos agent, comic relief, secretly the wisest about what actually matters.
 - **O Gato** — a fat ginger cat who witnesses every crime and judges silently.
   Recurring visual button on episode endings.
 
+---
+
+## Recurring guests
+
+### Ingrid — *the Auditor* (recurring)
+The beloved-strict foreign expat who has adopted the *barrio* harder than anyone
+born in it. Cares about How Things Are Done more than the natives do — and they
+half-resent, half-adore her for it. A natural ally to Carme (two clipboards, one
+crusade) and a foil to the barrio's *"bah, it's fine"* fatalism.
+- **Color:** olive green + hi-vis yellow. **Prop:** a spirit level she carries everywhere.
+- **Silhouette:** upright, brisk, blonde ponytail — the youngest energy on the block.
+- **Prompt anchor:** `Ingrid — Northern-European expat woman, late 30s, long blonde hair in a practical ponytail, bright blue eyes, olive waxed rain jacket over hi-vis vest, measuring tape + clipboard, precise upright posture`
+
+## Episode guest cast
+
+Guests anchor per-episode; promote to recurring if they earn it.
+
+- **Mavi** *(Ep.01)* — the *barrio* hairdresser; forty years of everyone's secrets
+  in her chair. Proud, wounded, dignified. Prop: hairdresser's scissors + smock.
+  Anchor: `Mavi — Galician woman, early 50s, practical dark bob, hairdresser's smock under a coat, warm tired eyes`
+- **Estíbaliz** *(Ep.01)* — the *tanatoestética* (makeup for the deceased). Calm,
+  gentle, unknowingly living Mavi's other life. Anchor: `Estibaliz — poised
+  Galician woman, late 30s, dark hair in a low bun, muted professional clothes, serene focused expression`
+- **Xurxo** *(Ep.01)* — the ex. Non-speaking. Exists only to look guilty. Anchor:
+  `Xurxo — average Galician man, 50s, receding hair, dark funeral coat, sheepish guilty posture`
+- **Lito** *(Ep.02)* — the serene "garden" grower across the lane. Uninvolved in
+  all conflict, permanently content. Prop: watering can + soft haze. Anchor:
+  `Lito — wiry older Galician man, long grey beard, wool beanie, chunky knit jumper, contented squint`
+
 ## Relationship map (the engine of every plot)
 
 ```
