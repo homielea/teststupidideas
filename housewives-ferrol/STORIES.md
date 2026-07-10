@@ -99,9 +99,11 @@ For each raw story, the agent fills this out before scripting:
     serenely uninvolved in a cloud of smoke while a goat eats the site plans;
     the animals as recurring saboteurs; the barrio secretly betting on whether
     the building passes inspection.
-  - *Fictionalization flag:* map the "strict German" onto **Carme** (she already
-    IS this energy — the clipboard she has no authority to carry) or a new
-    composite expat, so it reads "that's so us," never "that's literally you."
+  - *Fictionalization (LOCKED 2026-07-10):* "strict German" → **Ingrid**, a
+    composite expat with a new name + new look (Carme rides along as her deputy).
+    Weed grower → **Lito**, new name + look; the weed is **kept** as barrio flavor
+    (human-gate call) but played with a wink, non-explicit, non-identifiable. See
+    `episodes/02-the-concrete-cube/`.
 -
 -
 
