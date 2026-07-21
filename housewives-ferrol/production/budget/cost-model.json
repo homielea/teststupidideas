@@ -1,0 +1,33 @@
+{
+  "_source": "housewives-ferrol/production/pipeline.md",
+  "_notes": [
+    "Credit rates transcribed from pipeline.md. Text/research stages are exact.",
+    "VIDEO model rates are ESTIMATES — pipeline.md only gives the formula (seconds * modelRate * 20), not per-model rates. The pilot's job is to pin these: run vidiq_balance before and after a real shot, then update modelRates below.",
+    "Estimates are set slightly HIGH on purpose so the guard warns early rather than late."
+  ],
+  "video": {
+    "formula": "seconds * modelRate * 20",
+    "defaultModel": "default",
+    "unknownSeconds": 8,
+    "modelRates": {
+      "_comment": "credits = seconds * rate * 20. Verify on the pilot.",
+      "sora-2-pro": 1.0,
+      "veo-3.1": 0.9,
+      "seedance": 0.5,
+      "default": 0.5
+    }
+  },
+  "broll": { "flat": 1 },
+  "voiceover": { "per1000Chars": 14 },
+  "voiceoverClone": { "flat": 50 },
+  "titles": { "generate": 5, "scorePer": 5 },
+  "thumbnail": { "generate": 22, "score": 5, "refine": 22 },
+  "compose": { "per4Seconds": 1 },
+  "motionGraphics": { "_estimated": true, "flat": 2 },
+  "research": {
+    "trending_videos": 5,
+    "video_stats": 5,
+    "video_comments": 5,
+    "channel_analytics": 5
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_note": "Tune these freely. Caps are in vidIQ credits. The guard reads this on every guarded call.",
+  "caps": {
+    "perEpisode": 200,
+    "perSession": 500,
+    "balanceFloor": 100
+  },
+  "guard": {
+    "enabled": true,
+    "mode": "block",
+    "_mode_options": "block = stop on breach (override available); warn = allow but flag",
+    "guardedTools": [
+      "vidiq_generate_video",
+      "vidiq_generate_clips",
+      "vidiq_generate_thumbnail",
+      "vidiq_refine_thumbnail",
+      "vidiq_voiceover_clone"
+    ],
+    "ledgerFile": "ledger.json",
+    "allowOnceFile": ".allow-once",
+    "balanceCacheFile": ".balance-cache"
+  }
+}

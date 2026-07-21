@@ -16,3 +16,9 @@
 # Scratch / local
 *.tmp
 .DS_Store
+
+# Budget module — local runtime state, never commit
+production/budget/ledger.json
+production/budget/.allow-once
+production/budget/.balance-cache
+production/budget/__pycache__/
